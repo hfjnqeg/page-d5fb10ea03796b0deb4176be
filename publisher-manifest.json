@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "57d930dd870dfba14f69ff92",
+  "owner": "hfjnqeg",
+  "repo": "page-d5fb10ea03796b0deb4176be",
+  "title": "WUXX",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d5fb10ea03796b0deb4176be",
+      "a": "WUXX",
+      "b": "2027官方最新地址导航",
+      "entity": "WUXX",
+      "brand": "WUXX",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4b85c491743dec4dd868c541e19fb1ba8776b999f478ece74e8d3b25689eda2f",
+      "content": {
+        "primary_entity": "WUXX",
+        "keyword1": "WUXX",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备差异选择客户端，查看对应订阅配置说明。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，即可开始配置订阅。",
+          "AI_CLOSING_TITLE": "轻松连接全球网络",
+          "AI_DESCRIPTION": "，WUXX 提供基础版、旗舰版与团队版三档套餐，分别适配个人轻度使用、多设备影音加速与团队协作场景。每月流量从 100GB 到 1000GB，设备并发数从 3 台到 20 台，用户可根据日常上网时长、流媒体需求和共享设备数量灵活选择。旗舰版侧重原生流媒体解锁与 IPLC 专线游戏加速，团队版提供 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURES_INTRO": "从套餐、设备与订阅周期三个角度快速了解 WUXX 的使用方式。",
+          "AI_FEATURES_TITLE": "核心特点",
+          "AI_FEATURE_TEXT_1": "基础版月付 ¥15，旗舰版月付 ¥35，团队版月付 ¥85；按年付分别仅需 ¥150、¥350、¥850，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "套餐按月按年灵活选",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，手机、电脑和平板可按需分配。",
+          "AI_FEATURE_TITLE_2": "设备数量按需匹配",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏加速与原生流媒体解锁，团队版提供 VIP 专属高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_3": "专项加速与定制路由",
+          "AI_GUIDE_INTRO": "三步完成 WUXX 服务选择与订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "WUXX 是面向海外网络访问的加速服务，提供基础版、旗舰版与团队版三档套餐，覆盖个人影音、游戏加速到团队协作场景。每月流量与设备数量灵活可选，按年付方案更具性价比。",
+          "AI_HERO_SUBTITLE": "海外网络加速，套餐灵活可选",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人至团队",
+          "AI_HIGHLIGHT_2": "月付年付，按需切换",
+          "AI_HIGHLIGHT_3": "多设备并发，节点按需选",
+          "AI_PLANS_INTRO": "基础版适合轻度上网，旗舰版兼顾流媒体与游戏，团队版面向多人共享与企业路由需求，按月或按年付费均可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量、并发设备数量与是否需要流媒体或游戏加速，从基础版、旗舰版、团队版中选定套餐。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "核对所选套餐的流量额度、设备上限与线路类型，确认满足日常使用与共享需求。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "按照对应设备客户端的使用说明，导入订阅信息并完成节点选择与连接。",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "WUXX 海外加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、套餐升级与付费周期。",
+          "AI_FAQ_QUESTION_1": "WUXX 的订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_1": "获取订阅链接后，打开你所用的客户端，找到订阅导入或添加配置的入口，粘贴链接并更新即可。不同客户端的操作路径略有差异，可参照相应客户端的文档说明。",
+          "AI_FAQ_QUESTION_2": "基础版、旗舰版和团队版的主要区别是什么？",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并提供 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、支持 20 台设备，包含 VIP 专属高带宽节点和企业定制路由。",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量超过套餐上限会怎样？",
+          "AI_FAQ_ANSWER_3": "套餐按同时在线设备数设定上限，超出后新设备可能无法连接。可以在授权设备中退出部分连接，或者升级到设备数量更多的档位，例如从基础版切换到旗舰版或团队版。",
+          "AI_FAQ_QUESTION_4": "年付和月付在费用上有什么不同？",
+          "AI_FAQ_ANSWER_4": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。年付相当于一次性支付全年费用，适合确定长期使用的用户。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景使用？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量，支持 20 台设备同时在线，并提供 VIP 专属高带宽节点和企业定制路由，适合设备数量较多、流量需求较高的团队协作场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--ytoo-eq8fm62ag92a88g.com",
+    "host": "xn--ytoo-eq8fm62ag92a88g.com"
+  },
+  "file_hashes": {
+    "index.html": "c6a7e917b3ab3f1ae1b27f45aa064b81978e3f98daaa1698967b4eb0bef2de00",
+    "sitemap.xml": "99632673ddf27738415c34f05dd4cc3c3d3414e2a6065a254594587ace4d93a2",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2b842f5ffdcb23c8eae70404e32f68d6234f09ba66857b5aa8def68331526846",
+    "robots.txt": "026f88adb592260f727edd4bd3113669373b699d76a4773b6b2cc9ae020b5c66",
+    "075d2bdbc5ad4162a79032441a6ddd4b.txt": "9e93975211cf5eaba9bc8c63a0b6dfb046568b9c41cdd0eb201e42c9bf1413aa"
+  },
+  "revision": "6b5bd4ef8e387353b9edd505862115d1b0562035296b04344c2acaf0e435c390"
+}
